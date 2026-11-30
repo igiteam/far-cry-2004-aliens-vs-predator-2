@@ -1,5 +1,5 @@
-# far-cry-2004-aliens-vs-predator-2-aliens-vs-predator-2
-## Far Cry 2004 - Aliens vs Predator 2
+# far-cry-2004-aliens-vs-predator-2
+## Far Cry 2004 - Aliens vs Predator 2 Remake
 A total conversion mod for Far Cry 2004 that remakes Aliens vs Predator 2.
 
 ## Github Treeview
